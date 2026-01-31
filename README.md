@@ -69,8 +69,8 @@ Detailed documentation, code, and results available in the respective repositori
 ---
 
 ### Professional Contact
-- **LinkedIn**: [linkedin.com/in/your-linkedin-username] — Preferred platform for professional discussions, feedback on projects, or exploring entry-level opportunities in mobility and AI.
-- **Email**: [your.email@example.com]
+- **LinkedIn**: [ https://www.linkedin.com/in/rudhra-patel-41a955357 ] — Preferred platform for professional discussions, feedback on projects, or exploring entry-level opportunities in mobility and AI.
+- **Email**: [ patelrudhra29@gmail.com ]
 
 Open to constructive feedback on repositories, collaboration on relevant topics, or conversations about advancements in autonomous systems and intelligent automotive engineering.
 
