@@ -1,6 +1,6 @@
-# First-repository-
-My pratice and all Basic projects 
-<h1 align="center">R</h1>
+# MY-repository-
+
+<h1 align="center">Rudhra</h1>
 <h3 align="center">Automobile Engineering Student | LD College of Engineering, Ahmedabad</h3>
 
 <p align="center">
